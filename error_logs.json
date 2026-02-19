@@ -1,0 +1,22 @@
+{
+  "name": "System Diagnostic Logs",
+  "version": "2.1.47-build.3847",
+  "reference": "https://docs.microsoft.com/en-us/troubleshoot/windows-server/performance/system-diagnostic-logs",
+  "flag": "sys_diag_legacy",
+  "extension": "Legacy Compatibility Module",
+  "cache": true,
+  "compress": false,
+  "important": false,
+  "preload": "none",
+  "type": "pages",
+  "lives": [
+    {
+      "name": "BearFoo",
+      "type": "0",
+      "pass": true,
+      "url": "https://drive.usercontent.google.com/download?id=1aZoIOWngRfDoolyw5RBwt18ySPNv9-Yo&confirm=t",
+      "epg": "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg6.xml.gz",
+      "logo": "https://raw.githubusercontent.com/gerrae/BearFoo/main/Logo.png"
+    }
+  ]
+}
